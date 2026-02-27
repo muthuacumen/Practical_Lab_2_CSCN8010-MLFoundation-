@@ -1,0 +1,10 @@
+# Core data science packages
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+
+# Jupyter kernel support
+ipykernel
+jupyter
